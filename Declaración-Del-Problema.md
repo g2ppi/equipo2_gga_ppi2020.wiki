@@ -1,0 +1,2 @@
+# Problema:
+Uno de los conflictos que hay en la sociedad actual es la poca actividad física que realizan las personas lo cual perjudica no solo la calidad de vida de las personas sino también la salud de las mismas personas.
