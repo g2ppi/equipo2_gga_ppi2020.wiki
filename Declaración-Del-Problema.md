@@ -1,2 +1,2 @@
 # Problema:
-Uno de los conflictos que hay en la sociedad actual es la poca actividad física que realizan las personas lo cual perjudica no solo la calidad de vida de las personas sino también la salud de las mismas personas.
+La poca y/o deplorable actividad física que llegan a realizar las personas sean jóvenes o adultos es causado en su mayoría por algunos factores tales como el desconocimiento de una rutina de entrenamiento, falta de compromiso a la hora de empezar una rutina o por la falta de implementos para realizarla ejercicio adecuadamente y como resultado de estas causas se obtiene que cientos o miles de personas bajan/pierden su estado físico. 
