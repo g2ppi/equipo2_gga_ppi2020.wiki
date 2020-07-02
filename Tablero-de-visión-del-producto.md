@@ -1,2 +1,2 @@
-# Visión
-Es una aplicación para adolescentes y adultos el cual trata de mejorar la vida saludable de sus usuarios con algunas rutinas de ejercicios
+Vision
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/Captura321.PNG)
