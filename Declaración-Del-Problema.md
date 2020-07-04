@@ -1,2 +1,2 @@
-# Problema:
+                                                               # Problema:
 La poca y/o deplorable actividad física que llegan a realizar las personas sean jóvenes o adultos es causado en su mayoría por algunos factores tales como el desconocimiento de una rutina de entrenamiento, falta de compromiso a la hora de empezar una rutina o por la falta de implementos para realizarla ejercicio adecuadamente y como resultado de estas causas se obtiene que cientos o miles de personas bajan/pierden su estado físico. 
