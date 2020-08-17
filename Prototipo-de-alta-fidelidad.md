@@ -1,1 +1,1 @@
-https://marvelapp.com/prototype/24hd1ge6/screen/71673700
+https://marvelapp.com/prototype/24hd1ge6
