@@ -1,3 +1,1 @@
 # El proyecto es una guía constructiva que a diferencia de otros parecidos no va a dar instrucciones directas sobre lo que debe hacer, si no que dará guías y ejemplos de su propósito.
-## Visión: Salud Desde Casa es un proyecto que va dirigido a las personas Jóvenes y adultos, creado a partir del problema del poco rendimiento fisico actual de las personas, de allí viene el nombre "Salud Desde Casa".
-### Es un tipo de producto que se especializa en brindar opciones que el propio usuario utilicé para mejorar su rendimiento y a diferencia de otras apps o programas este permite al usuario decidir lo que quiere ejercer.
