@@ -1,5 +1,2 @@
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/HU_A.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/HU_B.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/HU_C.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/HU_D.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/HU_E.PNG)
+
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/Captura%201.PNG)
