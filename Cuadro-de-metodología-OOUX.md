@@ -1,1 +1,1 @@
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/ooux_2.PNG)
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/WhatsApp%20Image%202020-09-28%20at%2010.23.43%20AM.jpeg)
