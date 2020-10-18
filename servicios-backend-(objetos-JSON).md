@@ -1,6 +1,1 @@
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SERVICIOS%20BACKEND%20IMAGEN%201.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SERVICIOS%20BACKEND%20IMAGEN%202.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SERVICIOS%20BACKEND%20IMAGEN%203.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SERVICIOS%20BACKEND%20IMAGEN%204.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SERVICIOS%20BACKEND%20IMAGEN%205.PNG)
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SERVICIOS%20BACKEND%20IMAGEN%206.PNG)
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/Alarma%20backend%201.PNG)
