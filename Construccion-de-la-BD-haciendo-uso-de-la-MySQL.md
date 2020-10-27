@@ -1,1 +1,1 @@
-![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/SQl-%20imagen.jpg)
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/cade58ee-4f6d-41ee-92a0-9367e5ca38c3.jpg)
