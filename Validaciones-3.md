@@ -1,0 +1,2 @@
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/validaciones%203_1.PNG)
+![](https://github.com/g2ppi/equipo2_gga_ppi2020/blob/circleci-project-setup/validaciones%203_2.PNG)
